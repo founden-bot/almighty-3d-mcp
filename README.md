@@ -1,0 +1,83 @@
+# Almighty 3D MCP Server (`you.almighty/3d-tools`)
+
+Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Claude Code**, **Cursor**, **Windsurf**, **VS Code**, and **ChatGPT** directly to **Almighty's** 3D game-asset pipeline tools, engine import code, public 3D gallery, and **Almighty Studio** (AI text/photo-to-3D model generation).
+
+- **Remote Streamable HTTP endpoint:** `https://almighty.you/api/mcp`
+- **Authentication:** None required (public read-only tools)
+- **Registry ID:** `you.almighty/3d-tools`
+- **Documentation:** https://almighty.you/mcp
+
+## Quick Start
+
+### Claude Code (CLI)
+
+```bash
+claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
+```
+
+### Cursor & Windsurf (`.cursor/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "almighty-3d": {
+      "url": "https://almighty.you/api/mcp"
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "almighty-3d": {
+      "type": "http",
+      "url": "https://almighty.you/api/mcp"
+    }
+  }
+}
+```
+
+## Available Tools (5)
+
+| Tool | What it does |
+|------|--------------|
+| `recommend_3d_pipeline` | Recommends the exact conversion, compression, and import workflow from any source format (`glb`, `gltf`, `fbx`, `obj`, `stl`, `3mf`, `usdz`, `vrm`, `mixamo`, or `none`) to any target (`unity`, `unreal`, `godot`, `threejs`, `babylonjs`, `ios-ar`, `3d-printing`, `web`), with direct local tool URLs and axis/scale/texture pitfalls. |
+| `list_free_3d_tools` | Lists Almighty's 25+ free zero-upload in-browser 3D viewers, Draco/WebP compressors, batch converters, and format converters (up to 150 MB), filterable by format or category. |
+| `get_engine_import_code` | Returns verified copy-paste code to load an animated character and switch named clips (`Idle`, `Wave`) in **three.js**, **Godot 4**, **Babylon.js 9**, **Unity 6 / 2022.3 LTS**, or **Unreal Engine 5**, plus guide and MIT sample links. |
+| `search_public_3d_models` | Searches Almighty's live public 3D gallery by keyword and returns rigged/animated metadata and interactive 3D stage URLs. |
+| `prepare_studio_3d_prompt` | Formats an engine-ready 3D generation prompt (A-pose/silhouette guidance for Mixamo rigging or watertight guidance for 3D printing) and returns pre-filled Almighty Studio URLs with Web GLB, Draco GLB, Mixamo-ready binary FBX 7.4 (embedded textures), and STL exports. |
+
+## Test with `curl`
+
+```bash
+# List available tools
+curl -s -X POST https://almighty.you/api/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
+
+# Get Unity GLB-to-FBX pipeline
+curl -s -X POST https://almighty.you/api/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"recommend_3d_pipeline","arguments":{"source_format":"glb","target_engine":"unity"}}}'
+```
+
+## Generate 3D Models in Almighty Studio
+
+Need original game-ready characters or props instead of placeholders? [Almighty Studio](https://almighty.you/?from=mcp&utm_source=github&utm_medium=readme&utm_campaign=almighty-3d-mcp) generates textured 3D models from text prompts or concept art with **Web GLB**, **Draco Compact GLB**, **Mixamo-ready binary FBX 7.4 (embedded PBR textures)**, and **STL** included.
+
+Start with a **free 3-credit trial** ($0 card check, never billed, no subscription) or grab the **[$5 Starter pack (10 credits / 6 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&from=mcp&utm_source=github&utm_medium=readme&utm_campaign=almighty-3d-mcp)**.
+
+## MIT Animated Character Starters (5 Engines)
+
+- **three.js + Vite:** [almighty-orbit-threejs](https://github.com/founden-bot/almighty-orbit-threejs) ([guide](https://almighty.you/mixamo-three-js))
+- **Godot 4:** [almighty-orbit-godot](https://github.com/founden-bot/almighty-orbit-godot) ([guide](https://almighty.you/guides/import-animated-glb-godot))
+- **Babylon.js 9 + Vite:** [almighty-orbit-babylonjs](https://github.com/founden-bot/almighty-orbit-babylonjs) ([guide](https://almighty.you/guides/import-animated-glb-babylonjs))
+- **Unity 2022.3 / Unity 6:** [almighty-orbit-unity](https://github.com/founden-bot/almighty-orbit-unity) ([guide](https://almighty.you/guides/import-glb-fbx-unity))
+- **Unreal Engine 5:** [almighty-orbit-unreal](https://github.com/founden-bot/almighty-orbit-unreal) ([guide](https://almighty.you/guides/import-glb-fbx-unreal-engine))
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
