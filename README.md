@@ -79,7 +79,7 @@ curl -s -X POST https://almighty.you/api/mcp \
 
 Need original game-ready characters or props instead of placeholders? [Almighty Studio](https://almighty.you/?from=mcp&utm_source=github&utm_medium=readme&utm_campaign=almighty-3d-mcp) generates textured 3D models from text prompts or concept art with **Web GLB**, **Draco Compact GLB**, **Mixamo-ready binary FBX 7.4 (embedded PBR textures)**, and **STL** included.
 
-Start with a **free 3-credit trial** ($0 card check, never billed, no subscription) or grab the **[$5 Starter pack (10 credits / 6 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&from=mcp&utm_source=github&utm_medium=readme&utm_campaign=almighty-3d-mcp)**.
+Start with a **free 3-credit trial** ($0 card check, never billed, no subscription), grab the **[$5 Starter pack (10 credits / 6 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&from=mcp&utm_source=github&utm_medium=readme&utm_campaign=almighty-3d-mcp)**, or pick up the **[$15 Maker pack (30 credits / 20 models, one-time, credits never expire)](https://almighty.you/?buy=pack-30&from=mcp&utm_source=github&utm_medium=readme&utm_campaign=almighty-3d-mcp)**.
 
 ## MIT Animated Character Starters (5 Engines)
 
