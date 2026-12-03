@@ -1,0 +1,24 @@
+{
+  "name": "almighty-3d",
+  "version": "2026.12.03",
+  "description": "Game-ready 3D asset pipeline tools, engine import code (Godot 4, Unity, Unreal Engine 5, Three.js, Babylon.js, Blender 4), public 3D gallery search, and Almighty 3D Studio prompt prep via keyless remote MCP.",
+  "author": {
+    "name": "Almighty 3D",
+    "url": "https://almighty.you"
+  },
+  "homepage": "https://almighty.you/mcp",
+  "repository": "https://github.com/founden-bot/almighty-3d-mcp",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "glb",
+    "fbx",
+    "godot",
+    "unity",
+    "unreal",
+    "threejs",
+    "blender",
+    "mcp",
+    "gamedev"
+  ]
+}
