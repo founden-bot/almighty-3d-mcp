@@ -4,7 +4,7 @@ Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Clau
 
 - **Remote Streamable HTTP endpoint:** `https://almighty.you/api/mcp`
 - **Authentication:** None required (public read-only tools)
-- **Registry ID:** `you.almighty/3d-tools`
+- **Registry ID:** `you.almighty/3d-tools` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/you.almighty%2F3d-tools/versions/latest))
 - **Documentation:** https://almighty.you/mcp
 
 ## Quick Start
