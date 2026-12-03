@@ -1,5 +1,7 @@
 # Almighty 3D MCP Server (`you.almighty/3d-tools`)
 
+[![Almighty 3D MCP connector](https://glama.ai/mcp/connectors/you.almighty/3d-tools/badges/score.svg)](https://glama.ai/mcp/connectors/you.almighty/3d-tools)
+
 Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Claude Code**, **Cursor**, **Windsurf**, **VS Code**, and **ChatGPT** directly to **Almighty's** 3D game-asset pipeline tools, engine import code, public 3D gallery, and **Almighty Studio** (AI text/photo-to-3D model generation).
 
 - **Remote Streamable HTTP endpoint:** `https://almighty.you/api/mcp`
