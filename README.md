@@ -40,6 +40,15 @@ claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
 }
 ```
 
+### Ready-to-use config files
+
+- [Cursor (`examples/cursor-mcp.json`)](examples/cursor-mcp.json)
+- [Windsurf (`examples/windsurf-mcp.json`)](examples/windsurf-mcp.json)
+- [VS Code (`examples/vscode-mcp.json`)](examples/vscode-mcp.json)
+- [Cline (`examples/cline-mcp-settings.json`)](examples/cline-mcp-settings.json)
+- [Claude Desktop (`examples/claude-desktop-mcp.json`)](examples/claude-desktop-mcp.json)
+- [One-step AI editor setup guide (`llms-install.md`)](llms-install.md)
+
 ## Available Tools (5)
 
 | Tool | What it does |
