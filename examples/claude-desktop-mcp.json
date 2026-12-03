@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "almighty-3d": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://almighty.you/api/mcp"
+      ]
+    }
+  }
+}
