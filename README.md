@@ -91,3 +91,11 @@ Start with a **free 3-credit trial** ($0 card check, never billed, no subscripti
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+## Auto-Discovery & Agent Skills
+
+Cloning this repository (or any of the 6 companion MIT engine/Blender starter repos) automatically exposes the keyless Almighty 3D MCP server (`https://almighty.you/api/mcp`) to:
+- **Claude Code:** `.mcp.json`, `.claude-plugin/plugin.json`, `AGENTS.md`, and `skills/almighty-3d/SKILL.md`
+- **Cursor:** `.cursor/mcp.json`
+- **VS Code Copilot:** `.vscode/mcp.json`
+- **Cline:** `llms-install.md` and `examples/cline-mcp-settings.json`
