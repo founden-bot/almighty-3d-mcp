@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "almighty-3d": {
+      "url": "https://almighty.you/api/mcp",
+      "disabled": false,
+      "autoApprove": [
+        "list_free_3d_tools",
+        "recommend_3d_pipeline",
+        "get_engine_import_code",
+        "search_public_3d_models",
+        "prepare_studio_3d_prompt"
+      ]
+    }
+  }
+}
