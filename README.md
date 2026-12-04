@@ -17,7 +17,7 @@ AI agents can generate textured PBR 3D models (`.glb`) programmatically with **n
 - **Endpoint:** `POST https://almighty.you/api/v1/generate-3d` (`$1.00 USD` per model)
 - **Protocols:** Stripe MPP (`USDC.e` on Tempo, gas sponsored) and x402 (`USDC` on Base)
 - **Free status polling:** `GET https://almighty.you/api/v1/generate-3d/{job_id}`
-- **OpenAPI 3.1 discovery spec:** `https://almighty.you/openapi.json` (indexed on x402scan & MPPScan)
+- **API docs & OpenAPI 3.1 discovery:** `https://almighty.you/ai-3d-api` | `https://almighty.you/openapi.json` | `https://almighty.you/.well-known/x402` (indexed on x402scan, MPPScan, x402-list, and 402 Index)
 
 ```bash
 # Probe live 402 payment challenge:
