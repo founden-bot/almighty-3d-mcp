@@ -11,6 +11,13 @@ Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Clau
 
 ## Quick Start
 
+### Claude Code Plugin Marketplace (1-command install)
+
+```bash
+/plugin marketplace add founden-bot/almighty-3d-mcp
+/plugin install almighty-3d@almighty-3d-marketplace
+```
+
 ### Agent Skill (Claude Code, Cursor, Codex, Windsurf, Antigravity)
 
 ```bash
