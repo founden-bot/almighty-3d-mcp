@@ -11,6 +11,14 @@ Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Clau
 
 ## Quick Start
 
+### Agent Skill (Claude Code, Cursor, Codex, Windsurf, Antigravity)
+
+```bash
+npx skills add founden-bot/almighty-3d-mcp
+```
+
+Live on [skills.sh](https://skills.sh/founden-bot/almighty-3d-mcp/almighty-3d), [Glama](https://glama.ai/mcp/connectors/you.almighty/3d-tools), [mcpub.dev](https://mcpub.dev), and the Official MCP Registry (`you.almighty/3d-tools`).
+
 ### Claude Code (CLI)
 
 ```bash
