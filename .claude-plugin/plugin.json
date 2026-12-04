@@ -1,7 +1,7 @@
 {
   "name": "almighty-3d",
-  "version": "2026.12.03",
-  "description": "Game-ready 3D asset pipeline tools, engine import code (Godot 4, Unity, Unreal Engine 5, Three.js, Babylon.js, Blender 4), public 3D gallery search, and Almighty 3D Studio prompt prep via keyless remote MCP.",
+  "version": "2026.12.04",
+  "description": "Game-ready 3D asset pipeline tools, engine import code (Godot 4, Unity, UE5, Three.js, Babylon.js, Blender 4), keyless remote MCP, and $1/call HTTP 402 AI 3D GLB generation API (Stripe MPP & x402).",
   "author": {
     "name": "Almighty 3D",
     "url": "https://almighty.you"
@@ -19,6 +19,9 @@
     "threejs",
     "blender",
     "mcp",
-    "gamedev"
+    "gamedev",
+    "x402",
+    "mpp",
+    "text-to-3d"
   ]
 }
