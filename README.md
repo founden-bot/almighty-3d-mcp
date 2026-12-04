@@ -116,3 +116,5 @@ Cloning this repository (or any of the 6 companion MIT engine/Blender starter re
 - **Cursor:** `.cursor/mcp.json`
 - **VS Code Copilot:** `.vscode/mcp.json`
 - **Cline:** `llms-install.md` and `examples/cline-mcp-settings.json`
+
+- **Unity Package Manager ([OpenUPM](https://openupm.com/packages/you.almighty.orbit/)):** `openupm add you.almighty.orbit` (`v1.2.0`, MIT)
