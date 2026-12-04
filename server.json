@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "you.almighty/3d-tools",
   "title": "Almighty 3D Tools & Studio",
-  "description": "3D asset pipelines, Unity/UE5/Godot/Babylon/three.js code, browser converters & Studio prompts.",
-  "version": "2026.12.03",
+  "description": "3D asset pipelines, Unity/UE5/Godot/Babylon/three.js code, converters & $1 HTTP 402 3D API.",
+  "version": "2026.12.04",
   "websiteUrl": "https://almighty.you/mcp",
   "repository": {
     "url": "https://github.com/founden-bot/almighty-3d-mcp",
