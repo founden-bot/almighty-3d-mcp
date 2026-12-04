@@ -9,6 +9,23 @@ Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Clau
 - **Registry ID:** `you.almighty/3d-tools` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/you.almighty%2F3d-tools/versions/latest))
 - **Documentation:** https://almighty.you/mcp
 
+
+## Autonomous Agent Pay-Per-Call 3D Generation (Stripe MPP & x402)
+
+AI agents can generate textured PBR 3D models (`.glb`) programmatically with **no signup or API key** using Machine Payments:
+
+- **Endpoint:** `POST https://almighty.you/api/v1/generate-3d` (`$1.00 USD` per model)
+- **Protocols:** Stripe MPP (`USDC.e` on Tempo, gas sponsored) and x402 (`USDC` on Base)
+- **Free status polling:** `GET https://almighty.you/api/v1/generate-3d/{job_id}`
+- **OpenAPI 3.1 discovery spec:** `https://almighty.you/openapi.json` (indexed on x402scan & MPPScan)
+
+```bash
+# Probe live 402 payment challenge:
+curl -i -X POST https://almighty.you/api/v1/generate-3d \
+  -H 'Content-Type: application/json' \
+  -d '{"prompt":"stylized medieval iron lantern with warm brass trim, game prop"}'
+```
+
 ## Quick Start
 
 ### Claude Code Plugin Marketplace (1-command install)
