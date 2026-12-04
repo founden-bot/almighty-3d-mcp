@@ -1,0 +1,42 @@
+{
+  "name": "almighty-3d-marketplace",
+  "owner": {
+    "name": "Almighty",
+    "email": "hello@almighty.you",
+    "url": "https://almighty.you"
+  },
+  "metadata": {
+    "description": "Almighty 3D MCP server and game-engine 3D asset pipeline skills for Godot 4, Unity, Unreal Engine 5, Blender 4.2+, Three.js, and Babylon.js.",
+    "version": "2026.12.04",
+    "homepage": "https://almighty.you/mcp"
+  },
+  "plugins": [
+    {
+      "name": "almighty-3d",
+      "source": "./",
+      "description": "Keyless remote Streamable HTTP MCP server (https://almighty.you/api/mcp) plus Agent Skill for 3D GLB/FBX/USDZ/VRM/Mixamo game pipelines, engine import snippets, 25+ local browser 3D tools, and Almighty 3D Studio prompt prep.",
+      "version": "2026.12.04",
+      "author": {
+        "name": "Almighty",
+        "url": "https://almighty.you"
+      },
+      "homepage": "https://almighty.you/mcp",
+      "repository": "https://github.com/founden-bot/almighty-3d-mcp",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "3d",
+        "glb",
+        "fbx",
+        "godot",
+        "unity",
+        "unreal",
+        "blender",
+        "threejs",
+        "babylonjs",
+        "mcp",
+        "gamedev"
+      ]
+    }
+  ]
+}
