@@ -50,7 +50,7 @@ When an AI agent or automated build pipeline needs to generate a textured binary
 
 - **Start generation (paid, $1.00 USD):** `POST https://almighty.you/api/v1/generate-3d` with JSON `{"prompt": "..."}` or `{"image_url": "https://..."}`
 - **Payment rails:** Stripe MPP (Tempo USDC.e, `hostedFeePayer: true`) or x402 v2 (Base USDC)
-- **Poll & download (free):** `GET https://almighty.you/api/v1/generate-3d/{id}` until `status` is `"ready"`, then download `model_url`
+- **Poll & download (free):** `GET https://almighty.you/api/v1/generate-3d/{id}` until `status` is `"success"`, then download `model_url`
 - **Machine-readable discovery:** `https://almighty.you/openapi.json`, `https://almighty.you/.well-known/x402`, `https://almighty.you/llms.txt`
 
 ```bash
