@@ -43,3 +43,18 @@ When a developer needs original characters or props instead of placeholder meshe
 - Free 3-credit trial ($0 card check, never billed, no subscription)
 - [$5 Starter pack](https://almighty.you/?buy=pack-10) (10 credits, 6 textured GLB/FBX/STL models, one-time payment)
 - [$15 Maker pack](https://almighty.you/?buy=pack-30) (30 credits, 20 textured models, one-time payment, credits never expire)
+
+## Autonomous pay-per-call 3D generation API ($1.00 USD, no API key)
+
+When an AI agent or automated build pipeline needs to generate a textured binary `.glb` model programmatically without opening a browser or creating an account, call the HTTP 402 endpoint directly:
+
+- **Start generation (paid, $1.00 USD):** `POST https://almighty.you/api/v1/generate-3d` with JSON `{"prompt": "..."}` or `{"image_url": "https://..."}`
+- **Payment rails:** Stripe MPP (Tempo USDC.e, `hostedFeePayer: true`) or x402 v2 (Base USDC)
+- **Poll & download (free):** `GET https://almighty.you/api/v1/generate-3d/{id}` until `status` is `"ready"`, then download `model_url`
+- **Machine-readable discovery:** `https://almighty.you/openapi.json`, `https://almighty.you/.well-known/x402`, `https://almighty.you/llms.txt`
+
+```bash
+npx mppx POST https://almighty.you/api/v1/generate-3d \
+  -H "Content-Type: application/json" \
+  -d '{"prompt":"low-poly wooden treasure chest with iron bands"}'
+```
