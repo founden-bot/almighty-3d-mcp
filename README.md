@@ -152,3 +152,9 @@ Need to inspect, convert, or optimize a 3D model locally in your browser (zero s
 - **[Blender .blend to GLB](https://almighty.you/blend-to-glb)** & **[Source .mdl to GLB](https://almighty.you/mdl-to-glb)**: Open native `.blend` and `.mdl` files right in the browser
 - **[GLB Texture Extractor](https://almighty.you/glb-texture-extractor)**: Inspect and export embedded PBR maps as PNG or ZIP
 - **[All 120+ Free Browser 3D Tools](https://almighty.you/tools)**: CAD (STEP/IGES), 3MF, STL splitter/repair/merger, VRM/PMX avatar tools, and 3D printing calculators
+
+## Related Open-Source TypeScript 3D Libraries (MIT)
+
+- [almighty-stl-tools](https://github.com/founden-bot/almighty-stl-tools): Binary/ASCII STL mesh repair, flat-capped plane splitting, merging, volume & lithophanes
+- [pbr-orm-packer](https://github.com/founden-bot/pbr-orm-packer): glTF/Unreal/Godot ORM and Unity HDRP/URP Mask Map texture channel packer & unpacker
+- [3d-print-flow-math](https://github.com/founden-bot/3d-print-flow-math): OrcaSlicer/PrusaSlicer capsule volumetric flow (mm3/s), Klipper rotation_distance, Marlin E-steps & magic Z layers
