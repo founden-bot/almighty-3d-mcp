@@ -166,3 +166,10 @@ In addition to the keyless MCP server, Almighty provides 170+ local browser 3D t
 - **Game & WebGL Pipelines:** [Mixamo to GLB](https://almighty.you/mixamo-to-glb), [FBX to GLB](https://almighty.you/fbx-to-glb), [GLB to FBX](https://almighty.you/glb-to-fbx), [FBX Texture Embedder](https://almighty.you/fbx-embed-textures), [GLB Draco Compressor](https://almighty.you/glb-compressor), [HDRI to Cubemap Skybox](https://almighty.you/hdri-to-cubemap), [ORM Texture Packer](https://almighty.you/orm-texture-packer).
 - **3D Printing & Parametric STL Generators:** [Gridfinity Bin & Baseplate Generator](https://almighty.you/gridfinity-bin-generator), [STL Hollowing & Drain Holes](https://almighty.you/stl-hollowing), [Miniature Base Generator](https://almighty.you/miniature-base-stl-generator), [3D Keychain & 2-Color Name Tag STL](https://almighty.you/3d-keychain-stl-generator), [Cookie & Clay Cutter STL](https://almighty.you/cookie-cutter-stl-generator), [3D Print Cost Calculator](https://almighty.you/3d-print-cost-calculator).
 - **Browse all 170+ tools:** [almighty.you/tools](https://almighty.you/tools)
+## Free Browser Alternatives & 3D Workflow Guides
+
+- [Mixamo Alternative (Browser FBX/GLB Animation & Rigging Tools)](https://almighty.you/mixamo-alternative)
+- [Blender Alternative for Instant 3D Format Conversion & Inspection](https://almighty.you/blender-alternative)
+- [Sketchfab Alternative (Zero-Upload Private GLB/FBX/USDZ Viewer)](https://almighty.you/sketchfab-alternative)
+- [Spline Alternative (Local GLB Compression & Web3D Prep)](https://almighty.you/spline-alternative)
+- [Browse All 170+ Free Zero-Upload Browser 3D Tools](https://almighty.you/tools)
