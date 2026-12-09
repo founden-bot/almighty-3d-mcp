@@ -158,3 +158,11 @@ Need to inspect, convert, or optimize a 3D model locally in your browser (zero s
 - [almighty-stl-tools](https://github.com/founden-bot/almighty-stl-tools): Binary/ASCII STL mesh repair, flat-capped plane splitting, merging, volume & lithophanes
 - [pbr-orm-packer](https://github.com/founden-bot/pbr-orm-packer): glTF/Unreal/Godot ORM and Unity HDRP/URP Mask Map texture channel packer & unpacker
 - [3d-print-flow-math](https://github.com/founden-bot/3d-print-flow-math): OrcaSlicer/PrusaSlicer capsule volumetric flow (mm3/s), Klipper rotation_distance, Marlin E-steps & magic Z layers
+
+## Free Local Browser 3D Tools (170+, Zero Upload)
+
+In addition to the keyless MCP server, Almighty provides 170+ local browser 3D tools (zero uploads, Web Worker processing):
+
+- **Game & WebGL Pipelines:** [Mixamo to GLB](https://almighty.you/mixamo-to-glb), [FBX to GLB](https://almighty.you/fbx-to-glb), [GLB to FBX](https://almighty.you/glb-to-fbx), [FBX Texture Embedder](https://almighty.you/fbx-embed-textures), [GLB Draco Compressor](https://almighty.you/glb-compressor), [HDRI to Cubemap Skybox](https://almighty.you/hdri-to-cubemap), [ORM Texture Packer](https://almighty.you/orm-texture-packer).
+- **3D Printing & Parametric STL Generators:** [Gridfinity Bin & Baseplate Generator](https://almighty.you/gridfinity-bin-generator), [STL Hollowing & Drain Holes](https://almighty.you/stl-hollowing), [Miniature Base Generator](https://almighty.you/miniature-base-stl-generator), [3D Keychain & 2-Color Name Tag STL](https://almighty.you/3d-keychain-stl-generator), [Cookie & Clay Cutter STL](https://almighty.you/cookie-cutter-stl-generator), [3D Print Cost Calculator](https://almighty.you/3d-print-cost-calculator).
+- **Browse all 170+ tools:** [almighty.you/tools](https://almighty.you/tools)
