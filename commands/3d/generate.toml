@@ -1,0 +1,6 @@
+description = "Write an engine-ready text-to-3D prompt for a new game asset, product or printable model"
+prompt = """
+The user wants a new 3D model: {{args}}
+
+Call the almighty-3d `prepare_studio_3d_prompt` tool with their description and intended use (game engine, rigging, 3D printing, product page). Return the formatted prompt and where to run it.
+"""

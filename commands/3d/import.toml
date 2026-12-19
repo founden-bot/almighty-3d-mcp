@@ -1,0 +1,6 @@
+description = "Get verified code to load an animated GLB/FBX character in Unity, Unreal, Godot, Babylon.js or three.js"
+prompt = """
+The user wants to load an animated 3D character in their engine: {{args}}
+
+Call the almighty-3d `get_engine_import_code` tool for that engine. Adapt the returned code to the user's project (file paths, clip names, framework version) and explain the import settings that must be set in the editor.
+"""

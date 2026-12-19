@@ -1,0 +1,6 @@
+description = "Plan a 3D format pipeline (source file to engine, store or printer) with Almighty 3D"
+prompt = """
+Plan the 3D asset pipeline for this request: {{args}}
+
+Call the almighty-3d `recommend_3d_pipeline` tool with the source format and the target. Then give the user: the exact steps in order, the free local tool for each conversion step (from `list_free_3d_tools`), file-size or triangle budgets for the target, and the pitfalls to check (scale, up-axis, textures, rig).
+"""

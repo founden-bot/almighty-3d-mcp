@@ -1,0 +1,12 @@
+{
+  "name": "almighty-3d",
+  "version": "2026.12.19",
+  "description": "3D asset pipelines for game, Shopify/WebAR and CAD work: GLB/FBX/USDZ/STL format routing, verified Unity, Unreal, Godot, Babylon.js and three.js import code, and commercial 3D cost estimates. Keyless remote MCP.",
+  "mcpServers": {
+    "almighty-3d": {
+      "httpUrl": "https://almighty.you/api/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

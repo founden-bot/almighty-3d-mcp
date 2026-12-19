@@ -1,0 +1,6 @@
+description = "Prepare product 3D models for Shopify and Apple AR Quick Look (GLB + USDZ budgets and steps)"
+prompt = """
+The user wants 3D or AR product models on a Shopify store: {{args}}
+
+Use the almighty-3d tools (`recommend_3d_pipeline` with target shopify, and `estimate_commercial_3d_workflow` if it is listed) to give: the GLB and USDZ requirements (15 MB Shopify cap, 4 MB mobile target), how to get there from what they have (photos, CAD, existing models), the free local tools to compress and check files, and a realistic cost and time for their number of SKUs, including the done-for-you option if they would rather not do it themselves.
+"""

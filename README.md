@@ -2,7 +2,7 @@
 
 [![Almighty 3D MCP connector](https://glama.ai/mcp/connectors/you.almighty/3d-tools/badges/score.svg)](https://glama.ai/mcp/connectors/you.almighty/3d-tools)
 
-Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Claude Code**, **Cursor**, **Windsurf**, **VS Code**, and **ChatGPT** directly to **Almighty's** 3D game-asset pipeline tools, engine import code, public 3D gallery, and **Almighty Studio** (AI text/photo-to-3D model generation).
+Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Claude Code**, **Gemini CLI**, **Cursor**, **Windsurf**, **VS Code**, and **ChatGPT** directly to **Almighty's** 3D game-asset pipeline tools, engine import code, public 3D gallery, and **Almighty Studio** (AI text/photo-to-3D model generation).
 
 - **Remote Streamable HTTP endpoint:** `https://almighty.you/api/mcp`
 - **Authentication:** None required (public read-only tools)
@@ -27,6 +27,14 @@ curl -i -X POST https://almighty.you/api/v1/generate-3d \
 ```
 
 ## Quick Start
+
+### Gemini CLI Extension (1-command install)
+
+```bash
+gemini extensions install https://github.com/founden-bot/almighty-3d-mcp
+```
+
+Adds the keyless `almighty-3d` MCP server, a `GEMINI.md` context file, and four commands: `/3d:pipeline`, `/3d:import`, `/3d:shopify`, `/3d:generate`.
 
 ### Claude Code Plugin Marketplace (1-command install)
 
