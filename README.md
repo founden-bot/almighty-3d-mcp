@@ -173,3 +173,13 @@ In addition to the keyless MCP server, Almighty provides 170+ local browser 3D t
 - [Sketchfab Alternative (Zero-Upload Private GLB/FBX/USDZ Viewer)](https://almighty.you/sketchfab-alternative)
 - [Spline Alternative (Local GLB Compression & Web3D Prep)](https://almighty.you/spline-alternative)
 - [Browse All 170+ Free Zero-Upload Browser 3D Tools](https://almighty.you/tools)
+
+
+## Commercial 3D Workflows (Shopify AR, CAD/STEP, Studio Sprints & Recurring Plans)
+
+Updated `v2026.12.19` adds **`estimate_commercial_3d_workflow`** plus full `step`, `iges`, `dxf`, `photo`, `shopify`, `webar`, `roblox`, and `cad` routing in `recommend_3d_pipeline`:
+
+- **Shopify & WebAR E-Commerce 3D Models**: [almighty.you/shopify-3d-models](https://almighty.you/shopify-3d-models?utm_source=github&utm_medium=repo&utm_campaign=almighty_3d_mcp) (sub-4 MB GLB + 64-byte aligned Apple USDZ, CC0 samples, $0/mo native Shopify viewer)
+- **CAD & STEP to Web 3D Pipeline**: [almighty.you/cad-to-web-3d](https://almighty.you/cad-to-web-3d?utm_source=github&utm_medium=repo&utm_campaign=almighty_3d_mcp) (100% local WebAssembly OpenCascade conversion, zero CAD uploads)
+- **For Studios & Agencies**: [almighty.you/studios](https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=almighty_3d_mcp) ($29/$99/$249/mo rollover plans, $149/$399 agency packs, $299 48h 10-asset sprints, Stripe Tax/VAT ID PDF invoices)
+- **Full Machine-Readable Spec**: [almighty.you/llms-full.txt](https://almighty.you/llms-full.txt)
