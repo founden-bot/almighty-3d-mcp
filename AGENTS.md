@@ -19,7 +19,7 @@ This repository documents and provides configuration presets for the **Almighty 
 2. `list_free_3d_tools`: Lists and filters 25+ browser-side, zero-upload 3D conversion, inspection, rigging, and compression tools on `https://almighty.you`.
 3. `get_engine_import_code`: Returns copy-pasteable TypeScript, GDScript, C#, or Unreal import setup code plus links to the open-source MIT starter repos.
 4. `search_public_3d_models`: Searches the public Almighty 3D model showcase for reference meshes and prompts.
-5. `prepare_studio_3d_prompt`: Shapes an engine-ready 3D asset prompt and returns deep links into Almighty 3D Studio (free 3-credit trial or $5 starter pack for 6 models).
+5. `prepare_studio_3d_prompt`: Shapes an engine-ready 3D asset prompt and returns deep links into Almighty 3D Studio (free 3-credit trial or $5 starter pack for 3 models).
 
 ## Quick Connect
 
@@ -39,4 +39,4 @@ Autonomous agents can generate textured `.glb` 3D models without an account or A
 - `POST https://almighty.you/api/v1/generate-3d` with `{"prompt":"..."}` or `{"image_url":"https://..."}` ($1.00 USD via Stripe MPP Tempo USDC.e or x402 Base USDC)
 - `GET https://almighty.you/api/v1/generate-3d/{id}` (free status polling returning `model_url`)
 - OpenAPI 3.1 discovery: `https://almighty.you/openapi.json` and `https://almighty.you/.well-known/x402`
-- Human credit packs (no subscription): `$5 Starter pack` (`https://almighty.you/?buy=pack-10`, 6 models) and `$15 Maker pack` (`https://almighty.you/?buy=pack-30`, 20 models).
+- Human credit packs (no subscription): `$5 Starter pack` (`https://almighty.you/?buy=pack-10`, 3 models) and `$15 Maker pack` (`https://almighty.you/?buy=pack-30`, 10 models).
