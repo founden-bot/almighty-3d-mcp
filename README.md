@@ -212,3 +212,19 @@ All 5 pay-per-job AI 3D tools on [Almighty](https://almighty.you/?utm_source=git
 - [Character Turnaround Sheet (Front, Side, Back) + Rigged 3D](https://almighty.you/character-turnaround-sheet) ([日本語](https://almighty.you/ja/character-turnaround-sheet) | [한국어](https://almighty.you/ko/character-turnaround-sheet) | [繁體中文](https://almighty.you/zh-tw/character-turnaround-sheet))
 - [3D Chibi Maker](https://almighty.you/chibi-maker) (rigged GLB, FBX & VRM with eye blinks and lip-sync)
 - [Plush Sewing Pattern Maker](https://almighty.you/plush-pattern-maker) (open-source ARAP unfolder: [founden-bot/mesh-to-plush-pattern](https://github.com/founden-bot/mesh-to-plush-pattern))
+
+## Full-Parity 3D REST API (`alm_live_...` Bearer Key)
+
+Need server-side batch automation beyond MCP? Almighty also ships a unified REST API matching the full web interface from a single credit balance (one-time packs from $5, valid 12 months, or Studio Pro $29-$249/mo):
+
+- `POST /api/v1/characters` (8 credits): Text or image to rigged 3D character (`VRM 1.0`, `VRM 0.x`, `FBX`, `PMX`, `GLB`)
+- `POST /api/v1/generate-3d` (3 credits or keyless `$1.00` HTTP 402): Text or photo to PBR 3D model (`GLB`, `USDZ`, `STL`)
+- `POST /api/v1/rig` (3 credits): 65-bone humanoid auto-rigging (`FBX`, `GLB`)
+- `POST /api/v1/texture` (2 credits): PBR texture repaint on any existing 3D mesh
+- `POST /api/v1/convert` (**0 credits / free with API key**): Synchronous 3D format conversion & optimization
+
+- **Interactive API Reference:** https://almighty.you/docs/api
+- **Create API Key & Playground:** https://almighty.you/app/api
+- **OpenAPI 3.1 Spec:** https://almighty.you/openapi.json
+- **OpenAI & MCP Tool Schemas:** `https://almighty.you/api/v1/tools?format=openai` and `?format=mcp`
+- **APIs.json Discovery:** https://almighty.you/apis.json
