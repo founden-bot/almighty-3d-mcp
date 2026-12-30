@@ -40,3 +40,11 @@ Autonomous agents can generate textured `.glb` 3D models without an account or A
 - `GET https://almighty.you/api/v1/generate-3d/{id}` (free status polling returning `model_url`)
 - OpenAPI 3.1 discovery: `https://almighty.you/openapi.json` and `https://almighty.you/.well-known/x402`
 - Human credit packs (no subscription): `$5 Starter pack` (`https://almighty.you/?buy=pack-10`, 3 models) and `$15 Maker pack` (`https://almighty.you/?buy=pack-30`, 10 models).
+
+## Full-Parity Developer REST API (Bearer Key)
+
+- **Console & Key Management:** `https://almighty.you/app/api` (`Authorization: Bearer alm_live_...`)
+- **API Reference:** `https://almighty.you/docs/api`
+- **OpenAPI 3.1 Spec:** `https://almighty.you/openapi.json`
+- **APIs.json Index:** `https://almighty.you/apis.json`
+- **Endpoints:** `POST /api/v1/characters` (8 credits, rigged VRM/PMX/FBX/GLB/STL), `POST /api/v1/generate-3d` (3 credits), `POST /api/v1/rig` (3 credits), `POST /api/v1/texture` (2 credits), `POST /api/v1/convert` (0 credits, free), `GET /api/v1/account`, `GET /api/v1/jobs`.
