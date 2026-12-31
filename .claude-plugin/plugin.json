@@ -1,9 +1,10 @@
 {
   "name": "almighty-3d",
-  "version": "2026.12.04",
-  "description": "Game-ready 3D asset pipeline tools, engine import code (Godot 4, Unity, UE5, Three.js, Babylon.js, Blender 4), keyless remote MCP, and $1/call HTTP 402 AI 3D GLB generation API (Stripe MPP & x402).",
+  "version": "2.0.0",
+  "description": "Generate game-ready rigged 3D characters (65-bone humanoid skeleton, 10 animations, GLB/FBX/VRM/PMX/STL) and textured PBR 3D models from text or images, inspect & export GLB/VRM files, and refill credits in one click via Almighty's OAuth 2.1 remote MCP server.",
   "author": {
-    "name": "Almighty 3D",
+    "name": "Almighty",
+    "email": "hello@almighty.you",
     "url": "https://almighty.you"
   },
   "homepage": "https://almighty.you/mcp",
@@ -11,8 +12,12 @@
   "license": "MIT",
   "keywords": [
     "3d",
+    "3d models",
+    "game characters",
     "glb",
     "fbx",
+    "vrm",
+    "stl",
     "godot",
     "unity",
     "unreal",
@@ -20,8 +25,7 @@
     "blender",
     "mcp",
     "gamedev",
-    "x402",
-    "mpp",
     "text-to-3d"
-  ]
+  ],
+  "logo": "assets/logo.svg"
 }
