@@ -1,0 +1,33 @@
+{
+  "name": "almighty-3d",
+  "version": "2.0.0",
+  "description": "Generate game-ready rigged 3D characters (65-bone humanoid skeleton, 10 animations, GLB/FBX/VRM/PMX/STL) and textured PBR 3D models from text or images, inspect & export GLB/VRM files, and refill credits in one click via Almighty's OAuth 2.1 remote MCP server.",
+  "author": {
+    "name": "Almighty",
+    "email": "hello@almighty.you"
+  },
+  "homepage": "https://almighty.you/mcp",
+  "repository": "https://github.com/founden-bot/almighty-3d-mcp",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "3d models",
+    "game characters",
+    "rigged 3d",
+    "glb",
+    "fbx",
+    "vrm",
+    "stl",
+    "godot",
+    "unity",
+    "unreal",
+    "threejs",
+    "blender",
+    "text-to-3d",
+    "image-to-3d",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg"
+}
