@@ -1,10 +1,10 @@
 {
   "name": "almighty-3d",
-  "version": "2026.12.19",
-  "description": "3D asset pipelines for game, Shopify/WebAR and CAD work: GLB/FBX/USDZ/STL format routing, verified Unity, Unreal, Godot, Babylon.js and three.js import code, and commercial 3D cost estimates. Keyless remote MCP.",
+  "version": "2026.12.31",
+  "description": "OAuth 2.1 remote MCP for generating game-ready rigged 3D characters (VRM/FBX/GLB), textured 3D models, GLB/FBX/USDZ/STL conversions, and Unity/Unreal/Godot/three.js pipelines.",
   "mcpServers": {
     "almighty-3d": {
-      "httpUrl": "https://almighty.you/api/mcp",
+      "httpUrl": "https://almighty.you/api/mcp/connect",
       "timeout": 30000
     }
   },
