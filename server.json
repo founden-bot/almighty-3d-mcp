@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "you.almighty/3d-tools",
   "title": "Almighty 3D Character, Model & REST API Tools",
-  "description": "Order rigged 3D characters ($5 look-first, VRM/FBX/PMX/GLB), full-parity 3D REST API & 564 tools.",
-  "version": "2026.12.30",
+  "description": "OAuth 2.1 remote MCP for rigged 3D characters, PBR models, GLB/FBX/VRM/STL pipelines & 3D tools.",
+  "version": "2026.12.31",
   "websiteUrl": "https://almighty.you/mcp",
   "repository": {
     "url": "https://github.com/founden-bot/almighty-3d-mcp",
@@ -18,7 +18,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://almighty.you/api/mcp"
+      "url": "https://almighty.you/api/mcp/connect"
     }
   ]
 }
