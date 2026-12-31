@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Almighty">
+  <!-- Almighty mark: the finger-heart gesture (index finger and thumb crossed to make a small
+       heart). ONE mark in the brand ink (#171717) on a chip of that same ink at 10% opacity, drawn
+       as a clean line so the little heart stays legible. A hairline stroke of the same ink fattens
+       the lines slightly so the mark holds at small sizes. Base geometry: Microsoft Fluent Emoji
+       "High Contrast" hand-with-index-finger-and-thumb-crossed (MIT), scaled and centered into this
+       64x64 grid with baked absolute coordinates (no group transform) so it renders identically in
+       browsers and in next/og (Satori). On a dark surface the container supplies a light chip (see
+       company-admin-sidebar); the asset itself stays brand-correct. Keep this path in sync with
+       apple-icon.tsx. -->
+  <rect width="64" height="64" rx="14" fill="#171717" fill-opacity="0.1"/>
+  <path fill="#171717" stroke="#171717" stroke-width="0.8" stroke-linejoin="round" d="M 13.83,31.1 A 3.12,3.12 0 0,0 13.55,31.66 A 17.57,17.57 0 0,0 11.77,39.37 C 11.77,49.11 19.67,57 29.4,57 C 35.54,57 40.93,53.87 44.09,49.13 L 50.72,40.53 A 7.23,7.23 0 0,0 49.27,30.28 A 6.81,6.81 0 0,0 46.08,24.9 A 6.79,6.79 0 0,0 42.83,23.87 A 7.28,7.28 0 0,0 38.69,18.65 L 39.39,17.65 A 6.75,6.75 0 0,0 29.39,8.71 A 9.37,9.37 0 0,0 28.86,8.33 C 27.22,7.23 24.7,6.37 22.04,7.7 C 20.71,8.36 19.59,9.27 18.86,10.49 A 6.01,6.01 0 0,0 18.05,14.19 C 18.24,16.14 19.3,17.89 19.81,18.74 L 19.89,18.87 A 26.55,26.55 0 0,1 20.23,19.46 L 20.26,19.51 C 20.5,20.04 20.69,20.49 20.84,20.87 L 16.03,27.88 A 17.65,17.65 0 0,0 13.83,31.1 M 18.19,30.18 Q 18.34,29.98 18.51,29.8 L 23.75,22.13 A 0.78,0.78 0 0,0 23.91,21.97 L 30.04,13.03 A 0.78,0.78 0 0,0 30.15,12.78 L 30.89,11.7 A 3.63,3.63 0 1,1 36.84,15.85 L 33.39,20.73 L 29.23,26.07 A 0.78,0.78 0 0,0 30.47,27.03 L 35.03,21.16 A 4.18,4.18 0 0,1 39.78,26.07 L 36.25,30.76 A 0.78,0.78 0 0,0 37.5,31.7 L 40.71,27.43 A 3.72,3.72 0 0,1 44.42,27.55 A 3.69,3.69 0 0,1 46.16,30.58 L 42.68,35.21 A 0.78,0.78 0 0,0 43.93,36.15 L 46.74,32.4 Q 46.99,32.51 47.21,32.66 L 47.24,32.68 L 47.28,32.7 A 4.1,4.1 0 0,1 48.25,38.62 L 41.55,47.31 A 14.5,14.5 0 0,1 15.36,35.72 A 14.37,14.37 0 0,1 16.46,32.81 L 16.48,32.79 L 16.46,32.79 L 16.52,32.71 Q 17.22,31.35 18.19,30.18 M 28.64,12.32 L 23.67,19.55 A 26.55,26.55 0 0,0 23.09,18.2 C 22.97,17.94 22.78,17.62 22.57,17.26 C 21.45,15.4 19.64,12.39 23.43,10.49 C 24.88,9.77 26.31,10.28 27.47,11.18 C 27.9,11.51 28.3,11.91 28.64,12.32"/>
+</svg>
