@@ -2,16 +2,40 @@
 
 **English** | [日本語](README.ja.md) | [繁體中文](README.zh-TW.md)
 
-
 [![Almighty 3D MCP connector](https://glama.ai/mcp/connectors/you.almighty/3d-tools/badges/score.svg)](https://glama.ai/mcp/connectors/you.almighty/3d-tools)
 
-Remote Streamable HTTP **Model Context Protocol (MCP)** server connecting **Claude Code**, **Gemini CLI**, **Cursor**, **Windsurf**, **VS Code**, and **ChatGPT** directly to **Almighty's** 3D game-asset pipeline tools, engine import code, public 3D gallery, and **Almighty Studio** (AI text/photo-to-3D model generation).
+Remote Streamable HTTP **Model Context Protocol (MCP)** server with **one-click OAuth 2.1** connecting **Cursor**, **Grok / Grok Bot**, **Claude Code**, **ChatGPT**, **Windsurf**, and **VS Code** directly to **Almighty 3D**: generate game-ready rigged 3D characters (65-bone humanoid skeleton, 10 animations, GLB/FBX/VRM/PMX/STL), textured PBR 3D models from text or images, server-side GLB/VRM conversion & optimization, and engine import code for Godot 4, Unity, Unreal Engine 5, Three.js, Babylon.js, and Blender.
 
-- **Remote Streamable HTTP endpoint:** `https://almighty.you/api/mcp`
-- **Authentication:** None required (public read-only tools)
+- **One-Click OAuth 2.1 Remote MCP Endpoint:** `https://almighty.you/api/mcp/connect`
+- **OAuth Discovery (RFC 9728 / RFC 8414 / RFC 7591):** `https://almighty.you/.well-known/oauth-protected-resource` & `https://almighty.you/.well-known/oauth-authorization-server`
+- **Public Read-Only Endpoint (No Auth):** `https://almighty.you/api/mcp`
 - **Registry ID:** `you.almighty/3d-tools` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/you.almighty%2F3d-tools/versions/latest))
-- **Documentation:** https://almighty.you/mcp
+- **Documentation & Setup:** https://almighty.you/mcp
 
+## Quick Install (Cursor, Grok Bot, Claude, Windsurf)
+
+```json
+{
+  "mcpServers": {
+    "almighty-3d": {
+      "type": "http",
+      "url": "https://almighty.you/api/mcp/connect"
+    }
+  }
+}
+```
+
+### Connected Workflow Tools (OAuth 2.1)
+
+| Tool | What it does |
+| --- | --- |
+| `check_balance` | Returns remaining 3D credits, active 12-month lots, and direct one-click Stripe pack refill links (no extra sign-in required). |
+| `create_game_character_pack` | Generates a rigged, animated 3D character (65 bones, 10 animations, GLB/FBX/VRM/PMX/STL) or 4-character ($15) / 10-character ($30) multi-rig sets. |
+| `create_3d_model` | Generates a textured PBR 3D model (GLB, FBX, STL) from a text prompt or public HTTPS image URL (3 credits, auto-refunded on upstream failure). |
+| `get_3d_job` | Polls any character or 3D model job and returns direct download URLs. |
+| `optimize_and_export_glb` | Validates and exports a `.glb` or `.vrm` into `fbx`, `vrm1`, `vrm0`, `pmx`, `stl`, or `glb` (0 credits for connected accounts). |
+
+When credits are low or empty, paid tools return an actionable HTTP 402 response with direct one-click Stripe Checkout refill links so you can top up and continue in the same session.
 
 ## Autonomous Agent Pay-Per-Call 3D Generation (Stripe MPP & x402)
 
