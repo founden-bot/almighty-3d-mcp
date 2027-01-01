@@ -262,3 +262,10 @@ Before shipping an original AI-generated 3D character in a commercial Steam, itc
 - **Interactive Release Checker & Runnable Godot 4 CC0 Sample ZIP:** https://almighty.you/game-character-license?utm_source=github&utm_medium=repo&utm_campaign=game_character_license
 - **Terms of Service §8 (Commercial Game Grant, rev 2026-12-31):** https://almighty.you/legal/terms#game-characters
 - **Included starter animations:** 10 motions from Quaternius Universal Animation Libraries 1 & 2 (CC0 1.0, not Adobe Mixamo). Extra Mixamo clips keep Adobe's raw-file restrictions; paid VRM exports disable redistribution (package FBX or GLB in game builds).
+
+## January 2027 Starter Kits & Multi-Character Packs
+
+- **Global Game Jam 2027 & January Jam Starter Kit (MIT Node/Python REST API + Godot 4 loader):** [founden-bot/ggj-2027-3d-character-kit](https://github.com/founden-bot/ggj-2027-3d-character-kit)
+- **Game Jam 4-Character Rigged Cast Packs ($15, see #1 first, GLB/FBX/VRM):** [almighty.you/game-jam-3d-characters](https://almighty.you/game-jam-3d-characters?utm_source=github&utm_medium=mcp_repo&utm_campaign=jan27_cast)
+- **VTuber & VRChat Multi-Avatar Sets (EN / JA / FR):** [almighty.you/vrm-avatar-set](https://almighty.you/vrm-avatar-set?utm_source=github&utm_medium=mcp_repo&utm_campaign=jan27_cast)
+- **3D-Printable STL & Multicolor 3MF Miniature Maker:** [almighty.you/ai-miniature-maker](https://almighty.you/ai-miniature-maker?utm_source=github&utm_medium=mcp_repo&utm_campaign=jan27_cast)
