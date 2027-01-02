@@ -48,3 +48,12 @@ APIキー不要でリモート Streamable HTTP MCP サーバーに接続でき�
 - [画像からMMD（PMX）モデル作成（日本語）](https://almighty.you/ja/image-to-mmd-model)
 - [ブラウザでVTuber体験（無料・インストール不要）](https://almighty.you/ja/vtuber-online)
 - [Developer API リファレンス](https://almighty.you/docs/api) / [OpenAPI JSON](https://almighty.you/openapi.json) / [クレジットパック](https://almighty.you/ai-3d-api)
+
+
+## ビフォーアフター実例・買い切りパック・REST API / HTTP 402（2027年1月）
+
+![2Dイラストから65ボーン3Dキャラクターへの変換実例](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/assets/almighty-before-after-2d-to-rigged-3d.png)
+
+- 日本語版ビフォーアフター＆REST API / MCPガイド（MIT Node.js / Pythonサンプル付き）: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/ja/
+- 3Dキャラクター4体セット（2,480円・1体目は3D確認後に決済）: https://almighty.you/ja/image-to-vrm?set=4
+- Studio & API 買い切りパック（10モデル 2,480円 / 35モデル $50、12か月有効・MCP共用）: https://almighty.you/pricing#packs
