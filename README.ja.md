@@ -57,3 +57,11 @@ APIキー不要でリモート Streamable HTTP MCP サーバーに接続でき�
 - 日本語版ビフォーアフター＆REST API / MCPガイド（MIT Node.js / Pythonサンプル付き）: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/ja/
 - 3Dキャラクター4体セット（2,480円・1体目は3D確認後に決済）: https://almighty.you/ja/image-to-vrm?set=4
 - Studio & API 買い切りパック（10モデル 2,480円 / 35モデル $50、12か月有効・MCP共用）: https://almighty.you/pricing#packs
+
+
+## 2027年最新ディスカバリー・アプリ連携
+
+- **MCP & AIエージェントドキュメントハブ:** https://founden-bot.github.io/almighty-3d-mcp/
+- **Global A2A Registry:** https://www.a2a-registry.org/agent/you.almighty.almighty_3d
+- **無料 iPhone / iPad / Mac 3Dビューアー（オフラインでVRM/PMX/GLB/FBX/STL表示）:** https://apps.apple.com/app/id6851774203
+- **2027年 VTuber / VRChat / MMD 料金比較:** [VTuber費用](https://almighty.you/ja/vtuber-model-cost) | [VRChat費用](https://almighty.you/ja/vrchat-avatar-commission-price) | [MMD費用](https://almighty.you/ja/mmd-model-commission-price)
