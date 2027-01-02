@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Almighty 3D MCP Server &amp; Agent Skills (Claude Code, Gemini CLI, Cursor, Perplexity, A2A)</title>
+  <meta name="description" content="Connect Claude Code, Gemini CLI, Cursor, Windsurf, VS Code, and A2A agents to Almighty 3D via OAuth 2.1 Streamable HTTP MCP for rigged VRM/FBX/PMX/GLB characters, PBR 3D models, watertight STL/3MF prints, and 320+ browser 3D tools." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #111827; background: #ffffff; max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.65; }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .sub { color: #4b5563; font-size: 1.05rem; margin-top: 0; }
+    .bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.92rem; border: 1px solid #d1d5db; color: #111827; }
+    .btn.primary { background: #111827; color: #ffffff; border-color: #111827; }
+    pre { background: #f3f4f6; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 0.88rem; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 0.94rem; }
+    th, td { border: 1px solid #e5e7eb; padding: 10px 12px; text-align: left; }
+    th { background: #f9fafb; }
+    img { max-width: 100%; height: auto; border-radius: 10px; border: 1px solid #e5e7eb; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <h1>Almighty 3D MCP Server &amp; Agent Skills</h1>
+  <p class="sub">One-click OAuth 2.1 Streamable HTTP MCP server (<code>you.almighty/3d-tools</code>) for Claude Code, Gemini CLI, Cursor, Windsurf, VS Code, and A2A agents.</p>
+  <div class="bar">
+    <a class="btn primary" href="https://almighty.you/mcp">MCP Setup &amp; Docs</a>
+    <a class="btn" href="https://almighty.you/pricing#packs">Credit Packs ($5 / $15 / $50)</a>
+    <a class="btn" href="https://almighty.you/image-to-vrm">2D to Rigged 3D ($5 Look-First)</a>
+    <a class="btn" href="https://apps.apple.com/app/id6851774203">Free iPhone &amp; Mac 3D Viewer</a>
+    <a class="btn" href="https://www.a2a-registry.org/agent/you.almighty.almighty_3d">Global A2A Registry</a>
+  </div>
+
+  <h2>1. Connect in 10 Seconds</h2>
+  <h3>Claude Code, Cursor, Windsurf, VS Code</h3>
+  <pre><code>{
+  "mcpServers": {
+    "almighty-3d": {
+      "type": "http",
+      "url": "https://almighty.you/api/mcp/connect"
+    }
+  }
+}</code></pre>
+  <h3>Gemini CLI Extension</h3>
+  <pre><code>gemini extensions install https://github.com/founden-bot/almighty-3d-mcp</code></pre>
+  <h3>Keyless Public Read-Only Endpoint (No Auth)</h3>
+  <pre><code>https://almighty.you/api/mcp</code></pre>
+
+  <h2>2. Real Before-and-After Output</h2>
+  <p>Rigged 65-bone humanoid character (VRM 0.x/1.0, VRChat PC + Quest, MMD PMX, Roblox R15, FBX/GLB) and watertight 32mm tabletop miniature (.stl / multicolor .3mf) generated from a single 2D illustration:</p>
+  <img src="https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/assets/almighty-before-after-2d-to-rigged-3d.png" alt="2D illustration to rigged 3D character before and after on Almighty" width="1280" height="720" />
+  <img src="https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/assets/almighty-before-after-2d-to-3d-print.png" alt="2D illustration to watertight 32mm STL and 3MF tabletop miniature on Almighty" width="1280" height="720" />
+
+  <h2>3. Verified 2027 Pricing (Pay Per Model or Pack, No Forced Subscription)</h2>
+  <table>
+    <thead><tr><th>Workflow</th><th>Pricing (2027)</th><th>Direct Link</th></tr></thead>
+    <tbody>
+      <tr><td>Single Rigged Character (Look-First: see in 3D before paying)</td><td>$5 once (VRM, VRChat, MMD PMX, Roblox R15, FBX, GLB)</td><td><a href="https://almighty.you/image-to-vrm">almighty.you/image-to-vrm</a></td></tr>
+      <tr><td>4-Character Rigged Cast Pack</td><td>$15 once ($3.75 / character)</td><td><a href="https://almighty.you/image-to-game-character?set=4">almighty.you/image-to-game-character?set=4</a></td></tr>
+      <tr><td>10-Character Rigged Cast Pack</td><td>$30 once ($3.00 / character)</td><td><a href="https://almighty.you/game-jam-3d-characters">almighty.you/game-jam-3d-characters</a></td></tr>
+      <tr><td>Watertight STL / Multicolor 3MF 3D Print</td><td>$3 once (Look-First preview)</td><td><a href="https://almighty.you/ai-stl-generator">almighty.you/ai-stl-generator</a></td></tr>
+      <tr><td>Studio &amp; REST API Credit Packs (12-month validity)</td><td>$5 (3 models) / $15 (10 models) / $50 (33 models)</td><td><a href="https://almighty.you/pricing#packs">almighty.you/pricing#packs</a></td></tr>
+      <tr><td>320+ Local Browser 3D Tools (GLB/FBX/VRM/PMX/STL/VTF/TXD/GIF)</td><td>Free (3/day anonymous, 4/day free account, $3 24h Unlimited)</td><td><a href="https://almighty.you/tools">almighty.you/tools</a></td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Machine-Readable Specs &amp; Discovery</h2>
+  <ul>
+    <li>Official MCP Registry: <a href="https://registry.modelcontextprotocol.io/v0.1/servers/you.almighty%2F3d-tools/versions/latest">you.almighty/3d-tools</a></li>
+    <li>Glama Connector: <a href="https://glama.ai/mcp/connectors/you.almighty/3d-tools">glama.ai/mcp/connectors/you.almighty/3d-tools</a></li>
+    <li>Global A2A Registry: <a href="https://www.a2a-registry.org/agent/you.almighty.almighty_3d">a2a-registry.org/agent/you.almighty.almighty_3d</a></li>
+    <li>OpenAPI 3.1 Spec: <a href="https://almighty.you/openapi.json">almighty.you/openapi.json</a></li>
+    <li>Agent Card: <a href="https://almighty.you/.well-known/agent-card.json">almighty.you/.well-known/agent-card.json</a></li>
+    <li>LLMs Directory: <a href="https://almighty.you/llms.txt">almighty.you/llms.txt</a></li>
+    <li>GitHub Repository: <a href="https://github.com/founden-bot/almighty-3d-mcp">github.com/founden-bot/almighty-3d-mcp</a></li>
+  </ul>
+</body>
+</html>
