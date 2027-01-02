@@ -276,3 +276,15 @@ Before shipping an original AI-generated 3D character in a commercial Steam, itc
 Verify VRChat PC/Quest performance ranks, 52 VRM humanoid bones, blink & 5-vowel lip-sync presets, and MMD PMX 2.0/2.1 headers locally in under 50 ms (zero dependencies, MIT license):
 - CLI script: https://github.com/founden-bot/image-to-vrm-vrchat-mmd-guide/blob/main/scripts/check-avatar.mjs
 - Live 2027 Benchmark (9 measured CC0 avatars + 4-language comparison): https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/vrm-pmx-validator-2027/
+
+
+## Live2D Layered PSD, VTuber, VRChat & Multi-Character Pack Workflows (2027)
+
+- **Zero-Dependency Live2D PSD (8BPS) & VRM/VRChat/PMX Binary Validators (MIT)**:
+  - Live2D Cubism PSD & manifest checker (`2048x3072` RGB 8-bit, 20 required rigging layers): https://github.com/founden-bot/image-to-vrm-vrchat-mmd-guide/blob/main/scripts/check-live2d-psd.mjs
+  - EN / JA / KO 2027 Live2D + VRM + VRChat benchmark: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/live2d-vrm-vtuber-2027/
+- **Free CC0 Practice Assets & Look-First Creation (no account required, pay only if kept)**:
+  - 6 Free CC0 20-layer Live2D Practice PSDs: https://almighty.you/free-live2d-psd
+  - Picture to Layered Live2D PSD ($5 single, $15 for 4, $30 for 10): https://almighty.you/image-to-live2d
+  - Picture to Rigged VRM 0.x/1.0 / VRChat Avatar ($5 single, $15 for 4, $30 for 10): https://almighty.you/image-to-vrm
+  - 4-Character Indie Game Cast Pack ($15) & 4-Mini 32mm Tabletop STL Pack ($15): https://almighty.you/game-jam-3d-characters and https://almighty.you/tabletop-miniature-packs
