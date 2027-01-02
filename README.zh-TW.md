@@ -57,3 +57,11 @@ curl -X POST https://almighty.you/api/v1/characters \
 - 繁體中文前後對照與 REST API / MCP 開發指南（含 MIT Node.js / Python 範例）: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/zh-tw/
 - VTuber / VRM 角色 4隻組（NT$490，第一隻先看3D再付）: https://almighty.you/zh-tw/image-to-vrm?set=4
 - Studio & API 一次買斷點數包（10模型 NT$490 / 35模型 $50，12個月有效）: https://almighty.you/pricing#packs
+
+
+## 2027 最新 Agent 探索與離線 3D 檢視器
+
+- **MCP 與 Agent 技術文件中心:** https://founden-bot.github.io/almighty-3d-mcp/
+- **Global A2A Registry:** https://www.a2a-registry.org/agent/you.almighty.almighty_3d
+- **免費 iPhone / iPad / Mac 3D 檢視器 App（離線開啟 VRM/PMX/GLB/FBX/STL）:** https://apps.apple.com/app/id6851774203
+- **2027 台灣 VTuber / VRChat / MMD 委託費用實測:** https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/zh-tw-vtuber-cost-2027/
