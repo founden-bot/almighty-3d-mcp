@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://founden-bot.github.io/almighty-3d-mcp/sitemap.xml
