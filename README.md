@@ -298,3 +298,9 @@ Verify VRChat PC/Quest performance ranks, 52 VRM humanoid bones, blink & 5-vowel
 ## 2027 Q1 3D Printing STL/3MF Validator & Benchmarks
 - Zero-dependency MIT binary/ASCII STL & 3MF manifold checker (`scripts/check-stl-3mf.mjs`) + EN/DE/FR/JA benchmarks: [stl-3mf-3d-print-2027](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/) ([DE](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/de/) · [FR](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/fr/) · [JA](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/ja/))
 - Direct watertight STL/3MF & tabletop miniature packs: [4-Mini ($15) / 10-Mini ($30)](https://almighty.you/tabletop-miniature-packs) · [AI STL ($3)](https://almighty.you/ai-stl-generator) · [iOS/macOS App](https://apps.apple.com/app/id6851774203)
+
+
+## Visual Before-and-After Demos & REST API Quickstarts (Jan 2027)
+
+- Visual 2D-to-rigged-3D and 2D-to-watertight-STL/3MF workflow guides: [English](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/) · [日本語](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/ja/) · [繁體中文](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/zh-tw/)
+- One-time 12-month Studio & API credit packs ($15 for 10 models / $50 for 35 models, shared with MCP): https://almighty.you/pricing#packs
