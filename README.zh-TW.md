@@ -48,3 +48,12 @@ curl -X POST https://almighty.you/api/v1/characters \
 - [圖片轉 MMD（PMX）3D 模型](https://almighty.you/zh-tw/image-to-mmd-model)
 - [瀏覽器免費體驗 3D VTuber 鏡頭追蹤](https://almighty.you/zh-tw/vtuber-online)
 - [完整 API 文件](https://almighty.you/docs/api) / [OpenAPI JSON](https://almighty.you/openapi.json) / [點數方案](https://almighty.you/ai-3d-api)
+
+
+## 2D轉3D前後對照實例・一次買斷點數包・REST API / HTTP 402（2027年1月）
+
+![2D立繪轉65骨架3D角色前後對照](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/assets/almighty-before-after-2d-to-rigged-3d.png)
+
+- 繁體中文前後對照與 REST API / MCP 開發指南（含 MIT Node.js / Python 範例）: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/zh-tw/
+- VTuber / VRM 角色 4隻組（NT$490，第一隻先看3D再付）: https://almighty.you/zh-tw/image-to-vrm?set=4
+- Studio & API 一次買斷點數包（10模型 NT$490 / 35模型 $50，12個月有效）: https://almighty.you/pricing#packs
