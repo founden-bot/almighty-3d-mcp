@@ -288,3 +288,9 @@ Verify VRChat PC/Quest performance ranks, 52 VRM humanoid bones, blink & 5-vowel
   - Picture to Layered Live2D PSD ($5 single, $15 for 4, $30 for 10): https://almighty.you/image-to-live2d
   - Picture to Rigged VRM 0.x/1.0 / VRChat Avatar ($5 single, $15 for 4, $30 for 10): https://almighty.you/image-to-vrm
   - 4-Character Indie Game Cast Pack ($15) & 4-Mini 32mm Tabletop STL Pack ($15): https://almighty.you/game-jam-3d-characters and https://almighty.you/tabletop-miniature-packs
+
+
+### Roblox Studio R15 Characters & Binary `.rbxm` Animations (Jan 2027)
+- [Image to Rigged Roblox Character + 10 R15 .rbxm Animations ($5 preview-first, 4 for $15, 10 for $30)](https://almighty.you/image-to-roblox-avatar)
+- [120+ Free CC0 Roblox R15/R6 .rbxm Animations](https://almighty.you/roblox-animations) | [Roblox Studio GLB/FBX Import Guide](https://almighty.you/guides/import-glb-fbx-roblox)
+- [2027 Roblox R15 Character & .rbxm Benchmark + MIT Validator CLI](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/roblox-r15-character-2027/)
