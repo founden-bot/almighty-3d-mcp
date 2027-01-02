@@ -10,7 +10,9 @@ Remote Streamable HTTP **Model Context Protocol (MCP)** server with **one-click 
 - **OAuth Discovery (RFC 9728 / RFC 8414 / RFC 7591):** `https://almighty.you/.well-known/oauth-protected-resource` & `https://almighty.you/.well-known/oauth-authorization-server`
 - **Public Read-Only Endpoint (No Auth):** `https://almighty.you/api/mcp`
 - **Registry ID:** `you.almighty/3d-tools` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/you.almighty%2F3d-tools/versions/latest))
-- **Documentation & Setup:** https://almighty.you/mcp
+- **Documentation & Setup:** https://almighty.you/mcp | [GitHub Pages MCP Hub](https://founden-bot.github.io/almighty-3d-mcp/)
+- **Global A2A Registry:** https://www.a2a-registry.org/agent/you.almighty.almighty_3d (`/.well-known/agent-card.json`)
+- **Free iPhone, iPad & Mac 3D Viewer App:** https://apps.apple.com/app/id6851774203
 
 ## Quick Install (Cursor, Grok Bot, Claude, Windsurf)
 
