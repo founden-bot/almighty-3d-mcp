@@ -44,3 +44,8 @@ claude mcp add --transport http almighty-3d https://almighty.you/api/mcp/connect
 ## Verify installation
 
 Call `list_presets` or `check_balance` (free) to confirm connection, or run `convert_3d_model` / `generate_3d_model` / `create_rigged_character` for full commercial GLB, Mixamo-ready FBX, VRM, USDZ, and STL output. Docs: https://almighty.you/mcp
+
+
+## Live2D Layered PSD, VRChat & 2027 Validator CLIs
+- Picture to 20-layer Live2D Cubism PSD ($5 Look-First, 4 for $15, 10 for $30): https://almighty.you/image-to-live2d (free CC0 practice PSDs: https://almighty.you/free-live2d-psd)
+- Zero-dependency MIT VRM/VRChat/PMX & Live2D PSD (8BPS) validators + EN/JA/KO benchmarks: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/live2d-vrm-vtuber-2027/
