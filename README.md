@@ -269,3 +269,10 @@ Before shipping an original AI-generated 3D character in a commercial Steam, itc
 - **Game Jam 4-Character Rigged Cast Packs ($15, see #1 first, GLB/FBX/VRM):** [almighty.you/game-jam-3d-characters](https://almighty.you/game-jam-3d-characters?utm_source=github&utm_medium=mcp_repo&utm_campaign=jan27_cast)
 - **VTuber & VRChat Multi-Avatar Sets (EN / JA / FR):** [almighty.you/vrm-avatar-set](https://almighty.you/vrm-avatar-set?utm_source=github&utm_medium=mcp_repo&utm_campaign=jan27_cast)
 - **3D-Printable STL & Multicolor 3MF Miniature Maker:** [almighty.you/ai-miniature-maker](https://almighty.you/ai-miniature-maker?utm_source=github&utm_medium=mcp_repo&utm_campaign=jan27_cast)
+
+
+## Open-Source VRM / VRMA / GLB / MMD PMX Binary Validator & 2027 Benchmark
+
+Verify VRChat PC/Quest performance ranks, 52 VRM humanoid bones, blink & 5-vowel lip-sync presets, and MMD PMX 2.0/2.1 headers locally in under 50 ms (zero dependencies, MIT license):
+- CLI script: https://github.com/founden-bot/image-to-vrm-vrchat-mmd-guide/blob/main/scripts/check-avatar.mjs
+- Live 2027 Benchmark (9 measured CC0 avatars + 4-language comparison): https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/vrm-pmx-validator-2027/
