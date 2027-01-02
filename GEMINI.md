@@ -6,7 +6,7 @@ You have the `almighty-3d` OAuth 2.1 remote MCP server (`https://almighty.you/ap
 
 - **Look-First 3D Characters (see the rigged 3D model first, pay only if you keep it):** $5 single character, $15 4-character cast pack ($3.75 each), $30 10-character pack ($3 each). Supports VRM 0.x/1.0, VRChat PC + Quest (<10K tris), MMD PMX, Roblox R15, Unity/Unreal/Godot FBX/GLB.
 - **Look-First 3D Models & Watertight 3D Prints:** $2 single photo-to-3D or text-to-3D model (https://almighty.you/ai-3d-model-generator), $3 watertight STL/3MF print (https://almighty.you/ai-stl-generator).
-- **Prepaid Studio & REST API Credit Packs (12-month validity, commercial rights included):** $5 Starter (10 credits / 3 models), $15 Maker (30 credits / 10 models), $50 Studio (100 credits / 33 models) at https://almighty.you/pricing#packs.
+- **Prepaid Studio & REST API Credit Packs (12-month validity, commercial rights included):** $5 Starter (10 credits / 3 models), $15 Maker (30 credits / 10 models), $50 Studio (105 credits / 35 models) at https://almighty.you/pricing#packs.
 - **Free iPhone, iPad & Mac 3D Viewer App:** https://apps.apple.com/app/id6851774203 (opens GLB, FBX, VRM, PMX, STL, 3MF, STEP, USDZ offline).
 
 ## When to Call Which MCP Tool
