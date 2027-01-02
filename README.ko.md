@@ -1,0 +1,23 @@
+# Almighty 3D MCP 서버 & REST API (한국어 가이드)
+
+Claude Code, Cursor, Windsurf, ChatGPT 및 자체 AI 에이전트에서 3D 캐릭터(VRM 0.x/1.0, VRChat PC+Quest, MMD PMX, Unity/Godot FBX/GLB), Live2D 파츠 분리 PSD, 3D 프린팅 STL 모델을 생성하고 변환하는 공식 Remote MCP 서버 및 REST API입니다.
+
+## 원클릭 연결 (OAuth 2.1 Remote MCP)
+
+```bash
+# Claude Code (OAuth 2.1 원클릭 연결)
+claude mcp add --transport http almighty-3d https://almighty.you/api/mcp/connect
+
+# 키 없이 Look-First 캐릭터 주문 및 무료 조회
+claude mcp add --transport http almighty-3d-free https://almighty.you/api/mcp
+```
+
+## 한국어 창작자 · 개발자 핵심 페이지 (먼저 3D/움직임 확인 후 결제)
+
+- **그림 1장으로 VRM 0.x/1.0 버튜버 아바타 생성 (6,900원 · 4종 세트 19,900원)**: https://almighty.you/ko/image-to-vrm
+- **그림 1장으로 Live2D 파츠 분리 PSD 생성 (20개 투명 레이어)**: https://almighty.you/ko/image-to-live2d
+- **무료 CC0 Live2D 연습용 PSD 6종 (가입 불필요)**: https://almighty.you/ko/free-live2d-psd
+- **그림 1장으로 VRChat PC+Quest 아바타 생성**: https://almighty.you/ko/image-to-vrchat-avatar
+- **그림 1장으로 MMD PMX 모델 생성**: https://almighty.you/ko/image-to-mmd-model
+- **개발자 REST API 문서 / OpenAPI 3.1 / MCP 메타데이터**: https://almighty.you/docs/api | https://almighty.you/openapi.json | https://almighty.you/.well-known/mcp.json
+- **MIT 오픈소스 VRM/VRChat/PMX & Live2D PSD 바이너리 검증 CLI**: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/live2d-vrm-vtuber-2027/ko/
