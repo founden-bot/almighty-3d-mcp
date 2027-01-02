@@ -1,7 +1,7 @@
 {
   "name": "almighty-3d",
-  "version": "2026.12.31",
-  "description": "OAuth 2.1 remote MCP for generating game-ready rigged 3D characters (VRM/FBX/GLB), textured 3D models, GLB/FBX/USDZ/STL conversions, and Unity/Unreal/Godot/three.js pipelines.",
+  "version": "2027.01.02",
+  "description": "OAuth 2.1 remote MCP for rigged 3D characters ($5 single / $15 4-pack / $30 10-pack in VRM/FBX/PMX/GLB), PBR 3D models, watertight STL/3MF 3D prints, and 320+ browser 3D tools.",
   "mcpServers": {
     "almighty-3d": {
       "httpUrl": "https://almighty.you/api/mcp/connect",
