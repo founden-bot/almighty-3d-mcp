@@ -21,3 +21,12 @@ claude mcp add --transport http almighty-3d-free https://almighty.you/api/mcp
 - **그림 1장으로 MMD PMX 모델 생성**: https://almighty.you/ko/image-to-mmd-model
 - **개발자 REST API 문서 / OpenAPI 3.1 / MCP 메타데이터**: https://almighty.you/docs/api | https://almighty.you/openapi.json | https://almighty.you/.well-known/mcp.json
 - **MIT 오픈소스 VRM/VRChat/PMX & Live2D PSD 바이너리 검증 CLI**: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/live2d-vrm-vtuber-2027/ko/
+
+
+## 2D->3D 전후 비교 실측・일회성 크레딧 팩・REST API / HTTP 402 (2027년 1월)
+
+![2D 일러스트에서 65본 리깅 3D 캐릭터 변환 전후](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/assets/almighty-before-after-2d-to-rigged-3d.png)
+
+- 전후 비교 및 REST API / HTTP 402 / MCP 가이드 (MIT Node.js / Python 예제): https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/
+- 3D 캐릭터 4종 세트 (19,900원, 첫 번째 캐릭터 3D 확인 후 결제): https://almighty.you/ko/image-to-vrm?set=4
+- Studio & API 12개월 일회성 팩 (10모델 19,900원 / 35모델 $50, 카카오페이·네이버페이 지원): https://almighty.you/pricing#packs
