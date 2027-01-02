@@ -294,3 +294,7 @@ Verify VRChat PC/Quest performance ranks, 52 VRM humanoid bones, blink & 5-vowel
 - [Image to Rigged Roblox Character + 10 R15 .rbxm Animations ($5 preview-first, 4 for $15, 10 for $30)](https://almighty.you/image-to-roblox-avatar)
 - [120+ Free CC0 Roblox R15/R6 .rbxm Animations](https://almighty.you/roblox-animations) | [Roblox Studio GLB/FBX Import Guide](https://almighty.you/guides/import-glb-fbx-roblox)
 - [2027 Roblox R15 Character & .rbxm Benchmark + MIT Validator CLI](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/roblox-r15-character-2027/)
+
+## 2027 Q1 3D Printing STL/3MF Validator & Benchmarks
+- Zero-dependency MIT binary/ASCII STL & 3MF manifold checker (`scripts/check-stl-3mf.mjs`) + EN/DE/FR/JA benchmarks: [stl-3mf-3d-print-2027](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/) ([DE](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/de/) · [FR](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/fr/) · [JA](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/ja/))
+- Direct watertight STL/3MF & tabletop miniature packs: [4-Mini ($15) / 10-Mini ($30)](https://almighty.you/tabletop-miniature-packs) · [AI STL ($3)](https://almighty.you/ai-stl-generator) · [iOS/macOS App](https://apps.apple.com/app/id6851774203)
