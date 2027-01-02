@@ -1,6 +1,6 @@
 # Almighty 3D MCP Server (`you.almighty/3d-tools`)
 
-**English** | [日本語](README.ja.md) | [繁體中文](README.zh-TW.md)
+**English** | [日本語](README.ja.md) | [繁體中文](README.zh-TW.md) | [한국어](README.ko.md)
 
 [![Almighty 3D MCP connector](https://glama.ai/mcp/connectors/you.almighty/3d-tools/badges/score.svg)](https://glama.ai/mcp/connectors/you.almighty/3d-tools)
 
