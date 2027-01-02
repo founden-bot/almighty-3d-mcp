@@ -48,3 +48,8 @@ Autonomous agents can generate textured `.glb` 3D models without an account or A
 - **OpenAPI 3.1 Spec:** `https://almighty.you/openapi.json`
 - **APIs.json Index:** `https://almighty.you/apis.json`
 - **Endpoints:** `POST /api/v1/characters` (8 credits, rigged VRM/PMX/FBX/GLB/STL), `POST /api/v1/generate-3d` (3 credits), `POST /api/v1/rig` (3 credits), `POST /api/v1/texture` (2 credits), `POST /api/v1/convert` (0 credits, free), `GET /api/v1/account`, `GET /api/v1/jobs`.
+
+
+## Live2D Layered PSD, VRChat & 2027 Validator CLIs
+- Picture to 20-layer Live2D Cubism PSD ($5 Look-First, 4 for $15, 10 for $30): https://almighty.you/image-to-live2d (free CC0 practice PSDs: https://almighty.you/free-live2d-psd)
+- Zero-dependency MIT VRM/VRChat/PMX & Live2D PSD (8BPS) validators + EN/JA/KO benchmarks: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/live2d-vrm-vtuber-2027/
