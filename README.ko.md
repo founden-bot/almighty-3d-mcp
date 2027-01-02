@@ -30,3 +30,11 @@ claude mcp add --transport http almighty-3d-free https://almighty.you/api/mcp
 - 전후 비교 및 REST API / HTTP 402 / MCP 가이드 (MIT Node.js / Python 예제): https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/
 - 3D 캐릭터 4종 세트 (19,900원, 첫 번째 캐릭터 3D 확인 후 결제): https://almighty.you/ko/image-to-vrm?set=4
 - Studio & API 12개월 일회성 팩 (10모델 19,900원 / 35모델 $50, 카카오페이·네이버페이 지원): https://almighty.you/pricing#packs
+
+
+## 2027 최신 에이전트 디스커버리 및 오프라인 3D 뷰어
+
+- **MCP 및 에이전트 문서 허브:** https://founden-bot.github.io/almighty-3d-mcp/
+- **Global A2A Registry:** https://www.a2a-registry.org/agent/you.almighty.almighty_3d
+- **무료 iPhone / iPad / Mac 3D 뷰어 앱 (오프라인 VRM/PMX/GLB/FBX/STL):** https://apps.apple.com/app/id6851774203
+- **2027 버튜버 / VRChat / MMD 제작 비용 비교:** [버튜버 비용](https://almighty.you/ko/vtuber-model-cost) | [VRChat 비용](https://almighty.you/ko/vrchat-avatar-commission-price) | [MMD 비용](https://almighty.you/ko/mmd-model-commission-price)
