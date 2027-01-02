@@ -306,3 +306,11 @@ Verify VRChat PC/Quest performance ranks, 52 VRM humanoid bones, blink & 5-vowel
 
 - Visual 2D-to-rigged-3D and 2D-to-watertight-STL/3MF workflow guides: [English](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/) · [日本語](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/ja/) · [繁體中文](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/zh-tw/)
 - One-time 12-month Studio & API credit packs ($15 for 10 models / $50 for 35 models, shared with MCP): https://almighty.you/pricing#packs
+
+## Interactive Google Colab 3D Inspector & Batch Pipeline (Zero Install)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/almighty-3d-mcp/blob/main/notebooks/almighty_q1_2027_3d_pipeline.ipynb)
+
+Inspect GLB/VRM triangle counts, bones, VRChat Quest budgets, and binary STL print dimensions in Python, or call the Almighty REST API from Google Colab: https://colab.research.google.com/github/founden-bot/almighty-3d-mcp/blob/main/notebooks/almighty_q1_2027_3d_pipeline.ipynb
+
+- Multi-Avatar Creator Packs (4 for USD 15, 10 for USD 30, see #1 in 3D first): https://almighty.you/avatar-packs
